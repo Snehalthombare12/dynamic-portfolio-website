@@ -1,0 +1,74 @@
+<%- include('header.ejs') %>
+
+<!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Turning Ideas Into Reality</h2>
+                <p class="section-desc">Get to know more about my background and what drives me</p>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="<%= about.image %>" alt="Alex Rivera" />
+                    <div class="about-experience-badge">
+                        <span>6+</span>
+                        Years Experience
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h3>Creative Developer &amp; UI/UX Designer</h3>
+                    <p><%= about.position %></p>
+                    <p><%= about.description %></p>
+                    
+                    <div class="about-info-grid">
+                        <div class="info-item">
+                            <span class="info-label">Name:</span>
+                            <span class="info-value"><%= about.name %></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value"><%= about.email %></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Location:</span>
+                            <span class="info-value"><%= about.location %></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label"><%= about.freelance %></span>
+                            <span class="info-value">Available</span>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="statistics">
+        <div class="container">
+            <div class="stat-grid">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="120">0</span>
+                    <span class="stat-label">Projects Completed</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="85">0</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="15">0</span>
+                    <span class="stat-label">Awards Won</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="4">0</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+<%- include('footer.ejs') %>

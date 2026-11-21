@@ -1,0 +1,58 @@
+<%- include('header.ejs') %>
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-primary text-white text-center">
+                    <h3>Edit hero Section</h3>
+                </div>
+
+                <div class="card-body">
+
+                    <form action="/admin/hero_edit" method="post" enctype="multipart/form-data">
+
+
+                         <div class="mb-3">
+                            <label class="form-label">Name</label>
+                           <input type="text" class="form-control" name="name" value="<%= hero.name %>">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label class="form-label">Position</label>
+                            <input type="text" class="form-control" name="position" value="<%= hero.position %>">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Description</label>
+                            <textarea name="description" class="form-control"><%= hero.description %></textarea>
+                        </div>
+
+                        <div class="mb-3">
+                            <img src="/<%= hero.image %>" height="150px" width="100px"><br><br>
+                            <label class="form-label">Add Image</label>
+                            <input type="hidden" class="form-control" name="old_image" value="<%= hero.image %>">
+                            <input type="file" class="form-control" name="image" value="<%= hero.image %>">
+                        </div>
+
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-success px-4">
+                                Update
+                            </button>
+
+                            <a href="" class="btn btn-secondary px-4">
+                                Cancel
+                            </a>
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<%- include('footer.ejs') %>

@@ -1,0 +1,109 @@
+                    
+<%- include('header.ejs') %>
+
+<style>
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        background: #fff;
+        margin-top: 20px;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    table tr:first-child {
+        background: #405189;
+        color: white;
+    }
+    table th,
+    table td {
+        padding: 14px 18px;
+        text-align: center;
+        border: 1px solid #e5e5e5;
+    }
+    table tr:nth-child(even) {
+        background: #f8f9fa;
+    }
+    table tr:hover {
+        background: #eef4ff;
+        transition: 0.3s;
+        color: navy;
+    }
+    table th {
+        font-weight: 600;
+    }
+    h1 {
+        margin-bottom: 20px;
+        color: #405189;
+    }
+    .delete-btn,
+    .edit-btn{
+        display:inline-flex;
+        justify-content:center;
+        align-items:center;
+        width:38px;
+        height:38px;
+        border-radius:6px;
+        text-decoration:none;
+        color:#fff;
+        margin:0 4px;
+        font-size:15px;
+    }
+    .delete-btn{
+        background:rgb(247, 12, 12);   /* Pink */
+    }
+    .edit-btn{
+        background:#f4c430;   /* Yellow */
+        color:#333;
+    }
+    .delete-btn:hover{
+        background:#f90359;
+    }
+    .edit-btn:hover{
+        background:#e6b800;
+    }
+</style>
+
+    <div class="page-content">
+        <div class="container-fluid">
+                <div>
+                    <h1 class="h3 mb-1">Portfolio List</h1>
+                    <a href="/admin/portfolio_add" >Add Portfolio</a>
+
+                </div>
+            <table border="1" width="100%">
+                <tr>
+                    <th>Sr.No</th>
+                    <th>image</th>
+                    <th>name</th>
+                    <th>project_type</th>
+                    <th>Icon</th>
+                    <th>Status</th>
+                </tr>
+
+                <% for(var i=0;i<portfolio.length;i++){ %>
+                    <tr>
+                        <th><%= i+1 %></th>
+                        <th>
+                            <img src="/<%= portfolio[i].image %>" height="100px">
+                        </th>
+                        <th><%= portfolio[i].name %></th>
+                        <th><%= portfolio[i].project_type %></th>
+                        <th><i class="<%= portfolio[i].icon %>"></i></th>
+
+                        <td>
+                            <a href="/admin/portfolio_delete/<%= portfolio[i].pid %>/<%= portfolio[i].image %>" class="delete-btn">
+                                <i class="fa-solid fa-trash"></i>
+                            </a>
+
+                            <a href="/admin/portfolio_update/<%= portfolio[i].pid %>" class="edit-btn">
+                                <i class="fa-solid fa-pen"></i>
+                            </a>
+                        </td>
+                    </tr>
+                <% } %>
+            </table>
+        </div>
+    </div>
+
+    <%- include('footer.ejs') %>

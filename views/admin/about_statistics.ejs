@@ -1,0 +1,56 @@
+<%- include('header.ejs') %>
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+
+            <div class="card shadow-lg border-0 mb-5">
+                <div class="card-header bg-primary text-white text-center">
+                    <h3>Edit About</h3>
+                </div>
+
+                <div class="card-body">
+
+                    <form action="/admin/about_statistics_edit" method="post" enctype="multipart/form-data">
+
+
+                        <div class="mb-3">
+                            <label class="form-label">Comleted projects</label>
+                            <input type="text" class="form-control" name="position" value="<%= data.position %>">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Happy Clients</label>
+                            <textarea name="clients" class="form-control"><%= data.clients %></textarea>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Awards Won</label>
+                           <input type="text" class="form-control" name="awards" value="<%= data.awards %>">
+                        </div>
+
+                         <div class="mb-3">
+                            <label class="form-label">Experience</label>
+                           <input type="text" class="form-control" name="experience" value="<%= data.experience %>">
+                        </div>
+
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-success px-4">
+                                Update
+                            </button>
+
+                            <a href="" class="btn btn-secondary px-4">
+                                Cancel
+                            </a>
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<%- include('footer.ejs') %>

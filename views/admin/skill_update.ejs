@@ -1,0 +1,89 @@
+<%- include('header.ejs') %>
+
+<style>
+    .box{
+        height: 400px;
+        width:33%;
+        border-radius: 25px;
+        margin-left: 430px;
+        /* margin-top: 80px; */
+        margin-bottom: 100px;
+        background-color: rgb(19, 19, 68);
+    }
+    .box form{
+    padding:40px 35px;
+    }
+    .box label{
+        display:block;
+        font-size:18px;
+        font-weight:600;
+        color:#fff;
+        margin-bottom:8px;
+    }
+    .box .form-control{
+        height:55px;
+        border:none;
+        border-radius:12px;
+        font-size:17px;
+        padding:0 18px;
+        margin-bottom:20px;
+        transition:.3s;
+    }
+    .box .form-control:focus{
+        outline:none;
+        box-shadow:0 0 12px rgba(255,255,255,.5);
+    }
+    .box .btn{
+        width:100%;
+        height:55px;
+        border:none;
+        border-radius:12px;
+        background:#fff;
+        color:#4f46e5;
+        font-size:18px;
+        font-weight:bold;
+        transition:.3s;
+    }
+    .box .btn:hover{
+        background:#f1f1f1;
+        transform:translateY(-2px);
+        box-shadow:0 8px 20px rgba(0,0,0,.2);
+    }
+    .box input::placeholder{
+        color:#888;
+    }
+</style>
+
+<!-- <a href="/admin/skill_list">
+    <button class="btn btn-primary w-25 ms-3 mt-2">View Technology List</button>
+</a> -->
+<h1 class="m-auto mt-4">Update Form</h1>
+
+<div class="box">
+    <form action="/admin/update_skill/<%= skill.ts_id %>" method="post">
+        <div class="mb-3">
+            <label for="username">
+                Technical Skills
+            </label>
+            <input type="text" name="tech_name" value="<%= skill.tech_name %>" class="form-control form-control-lg"  
+            placeholder="Enter your skills" required />
+        </div>
+                            
+        <div class="mb-3">
+            <label for="username">
+                percent(%)
+            </label>
+                <input type="text" name="tech_per" value="<%= skill.tech_per %>" class="form-control form-control-lg" id="username" 
+                placeholder="enter percent" required />
+        </div>
+                            
+        <button type="submit" class="btn btn-primary w-50 mt-4 ms-3" id="loginBtn">
+            <span>Update</span>
+        </button>
+        <a href="/admin/skill_list" class="btn btn-primary w-25 pt-3 mt-4 ms-3">
+            Back
+        </a>
+    </form>
+</div>
+
+<%- include('footer.ejs') %>

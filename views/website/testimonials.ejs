@@ -1,0 +1,50 @@
+<%- include('header.ejs') %>
+
+<section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Clients Say</h2>
+            </div>
+            
+            <div class="testimonial-slider">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <!-- Testimonial 1 -->
+
+                    <% for(var i=0;i<testimonials.length;i++){ %>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="<%= testimonials[i].icon %>"></i>
+                            <i class="<%= testimonials[i].icon %>"></i>
+                            <i class="<%= testimonials[i].icon %>"></i>
+                            <i class="<%= testimonials[i].icon %>"></i>
+                            <i class="<%= testimonials[i].icon %>"></i>
+                        </div>
+                        <p class="testimonial-text"><%= testimonials[i].review %></p>
+                        <div class="testimonial-author">
+                            <img src="<%= testimonials[i].photo %>" alt="Client 1" />
+                            <div class="author-info">
+                                <h4><%= testimonials[i].client_name %></h4>
+                                <span><%= testimonials[i].company_name %></span>
+                            </div>
+                        </div>
+                    </div>
+                    <% } %>
+                    
+                </div>
+                
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button class="slider-btn" id="prevTestimonial"><i class="fas fa-chevron-left"></i></button>
+                    <div class="slider-dots" id="testimonialDots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="slider-btn" id="nextTestimonial"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<%- include('footer.ejs') %>

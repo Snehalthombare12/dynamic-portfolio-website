@@ -1,0 +1,28 @@
+<%- include('header.ejs') %>
+
+ <!-- ===== SERVICES SECTION ===== -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Services</span>
+                <h2 class="section-title">What I Offer</h2>
+                <p class="section-desc">Expert solutions tailored to bring your vision to life</p>
+            </div>
+            
+            <div class="services-grid">
+
+                <% for(var i=0;i<service.length;i++){ %>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="<%= service[i].icon %>"></i>
+                    </div>
+                    <h3><%= service[i].service_title %></h3>
+                    <p><%= service[i].service_desc %></p>
+                </div>
+                <% } %>
+                
+            </div>
+        </div>
+    </section>
+
+<%- include('footer.ejs') %>

@@ -1,0 +1,103 @@
+<%- include('header.ejs') %>
+
+<style>
+    .box{
+        height: 570px;
+        width:35%;
+        border-radius: 25px;
+        margin-left: 400px;
+        /* margin-top: 80px; */
+        background-color: rgb(19, 19, 68);
+    }
+    .box form{
+    padding:40px 35px;
+}
+
+.box label{
+    display:block;
+    font-size:18px;
+    font-weight:600;
+    color:#fff;
+    margin-bottom:8px;
+}
+
+.box .form-control{
+    height:55px;
+    border:none;
+    border-radius:12px;
+    font-size:17px;
+    padding:0 18px;
+    margin-bottom:20px;
+    transition:.3s;
+}
+
+.box .form-control:focus{
+    outline:none;
+    box-shadow:0 0 12px rgba(255,255,255,.5);
+}
+
+.box .btn{
+    width:100%;
+    height:55px;
+    border:none;
+    border-radius:12px;
+    background:#fff;
+    color:#4f46e5;
+    font-size:18px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.box .btn:hover{
+    background:#f1f1f1;
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+.box input::placeholder{
+    color:#888;
+}
+</style>
+
+<h1 class="m-auto mb-4">Add Experience</h1>
+<div class="box">
+    <form action="/admin/update_experience/<%= experience.eid %>" method="post">
+        <div class="mb-1">
+            <label>
+                exp_duration
+            </label>
+            <input type="text" name="exp_duration" value="<%= experience.exp_duration %>" class="form-control form-control-sm"  
+            placeholder="duration" required />
+        </div>
+                            
+        <div class="mb-3">
+            <label>
+                exp_position
+            </label>
+            <input type="text" name="exp_position" value="<%= experience.exp_position %>" class="form-control form-control-lg" id="username" 
+            placeholder="position" required />
+        </div>
+
+        <div class="mb-3">
+            <label>
+                exp_company
+            </label>
+            <input type="text" name="exp_company" value="<%= experience.exp_company %>" class="form-control form-control-lg" id="username" 
+            placeholder="company" required />
+        </div>
+
+        <div class="mb-3">
+            <label>
+                exp_desc
+            </label>
+            <input type="text" name="exp_desc" value="<%= experience.exp_desc %>" class="form-control form-control-lg" id="username" 
+            placeholder="description" required />
+        </div>
+                            
+        <button type="submit" class="btn btn-primary btn-lg w-100" id="loginBtn">
+            <span>Update</span>
+        </button>
+    </form>
+</div>
+
+<%- include('footer.ejs') %>
