@@ -1,52 +1,127 @@
-# Alex Rivera – Dynamic Portfolio Website
+# Dynamic Portfolio Website with Admin Panel
 
 ## About the Project
 
-Alex Rivera is a dynamic personal portfolio website developed using Node.js, Express.js, EJS, and MySQL.
+The Dynamic Portfolio Website is a web-based application developed using Node.js, Express.js, EJS, and MySQL. It includes a public portfolio website and an admin panel that allows the administrator to manage website content dynamically.
 
-The project includes two main sections: a Main Website and an Admin Panel. The Main Website displays professional information, skills, projects, and other portfolio details, while the Admin Panel allows the administrator to manage website content.
+The website displays portfolio information such as profile details, skills, education, experience, services, projects, blogs, testimonials, and contact information.
+
+## Features
+
+### Public Website
+- Home Page
+- About Me
+- Skills
+- Education
+- Experience
+- Services
+- Portfolio / Projects
+- Blogs
+- Testimonials
+- Contact Page
+
+### Admin Panel
+- Admin Login
+- Dashboard
+- Manage About Section
+- Manage Skills
+- Manage Education
+- Manage Experience
+- Manage Services
+- Manage Portfolio Projects
+- Manage Blogs
+- Manage Testimonials
+- Manage Contact Enquiries
+- Website Settings
+- Add, Update and Manage Website Content
 
 ## Technologies Used
 
-- Node.js
-- Express.js
-- EJS
-- MySQL
 - HTML5
 - CSS3
 - JavaScript
 - Bootstrap
+- Node.js
+- Express.js
+- EJS
+- MySQL
 
-## Main Modules
+## Project Structure
 
-### 1. Main Website
-- Professional portfolio presentation
-- About section
-- Skills and projects showcase
-- Contact section
-- Dynamic content display
+```text
+dynamic-portfolio-website/
+│
+├── public/
+│   ├── admin/
+│   ├── website/
+│   └── uploads/
+│
+├── routes/
+│   ├── admin.js
+│   └── website.js
+│
+├── views/
+│   ├── admin/
+│   └── website/
+│
+├── server.js
+├── package.json
+├── package-lock.json
+└── README.md
+```
 
-### 2. Admin Panel
-- Admin login
-- Dashboard
-- Content management
-- Add, update and delete records
-- MySQL database integration
+## Installation and Setup
 
-## Installation
+### 1. Clone the Repository
 
-1. Clone the repository.
-2. Open the project folder in VS Code.
-3. Install dependencies:
+```bash
+git clone https://github.com/Snehalthombare12/dynamic-portfolio-website.git
+```
 
-   npm install
+### 2. Open the Project Folder
 
-4. Configure the MySQL database.
-5. Set up environment variables.
-6. Start the application:
+```bash
+cd dynamic-portfolio-website
+```
 
-   npm start
+### 3. Install Dependencies
 
-## Developer
+```bash
+npm install
+```
+
+### 4. Database Setup
+
+- Install and open MySQL Workbench.
+- Create a MySQL database.
+- Import the SQL file provided in the project.
+- Configure the database connection in the project.
+
+### 5. Run the Project
+
+```bash
+node server.js
+```
+
+### 6. Open in Browser
+
+```text
+http://localhost:3000
+```
+
+Admin Panel:
+
+```text
+http://localhost:3000/admin
+```
+
+## Project Purpose
+
+This project was developed to practice full-stack web development, database connectivity, dynamic content management, CRUD operations, routing, and the development of an admin panel using Node.js and Express.js.
+
+## Author
 
 **Snehal Thombare**
+
+GitHub: [Snehalthombare12](https://github.com/Snehalthombare12)
+ाठव. मग पुढचा step आपण करू — **repository मधून unnecessary files काढून `.gitignore` व्यवस्थित करू**, विशेषतः `node_modules` GitHub वर ठेवायचं नाही.
