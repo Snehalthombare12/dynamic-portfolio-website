@@ -124,4 +124,3 @@ This project was developed to practice full-stack web development, database conn
 **Snehal Thombare**
 
 GitHub: [Snehalthombare12](https://github.com/Snehalthombare12)
-ाठव. मग पुढचा step आपण करू — **repository मधून unnecessary files काढून `.gitignore` व्यवस्थित करू**, विशेषतः `node_modules` GitHub वर ठेवायचं नाही.
